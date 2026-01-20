@@ -1,0 +1,5 @@
+{
+  "name": "Supersonic Number Guess",
+  "description": "A premium 1-100 number guessing game with real-time leaderboard tracking using Supabase. Compete for the fastest time and fewest attempts!",
+  "requestFramePermissions": []
+}
